@@ -162,7 +162,7 @@
     "texto": "[INGLÊS TÉCNICO] Avaliação: 1ª Avaliação (avaliacao 30/11/2026)",
     "prazo": 1795996800000,
     "feita": false,
-    "lembrado": false,
+    "lembrado": true,
     "pg_id": "73e931d6-2912-4b0d-8e3b-283cfbbc46d5"
   },
   {
@@ -170,15 +170,7 @@
     "texto": "[METODOLOGIA EXTENSIONISTA] Entrega dos Resultados do Projeto de Exten o - atrasado (tarefa 30/11/2026)",
     "prazo": 1795996800000,
     "feita": false,
-    "lembrado": false,
+    "lembrado": true,
     "pg_id": "62fef01c-2e95-4367-89cd-d01272422060"
-  },
-  {
-    "id": 23,
-    "texto": "[BANCO DE DADOS I] Atividade 10 - Comando SELECT (tarefa 02/12/2026)",
-    "prazo": 1796169600000,
-    "feita": false,
-    "lembrado": false,
-    "pg_id": "625faa25-ebdd-4be6-bc51-80c5eb69784b"
   }
 ]
