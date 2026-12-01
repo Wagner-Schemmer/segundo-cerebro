@@ -1,7 +1,7 @@
 ---
 tipo: materia
 sigaa: true
-atualizado: 2026-11-26
+atualizado: 2026-12-01
 tags: [faculdade, "inglês técnico"]
 ---
 
@@ -9,7 +9,6 @@ tags: [faculdade, "inglês técnico"]
 
 ## 📋 Atividades e prazos (via SIGAA)
 
-- 📝 **23/11/2026 23:59** — abstract - PPI
 - 🧪 **30/11/2026** — Avaliação: 1ª Avaliação
 
 ## 🔑 Conceitos-chave

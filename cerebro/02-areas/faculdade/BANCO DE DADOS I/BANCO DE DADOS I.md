@@ -1,7 +1,7 @@
 ---
 tipo: materia
 sigaa: true
-atualizado: 2026-11-26
+atualizado: 2026-12-01
 tags: [faculdade, "banco de dados i"]
 ---
 
