@@ -1,7 +1,7 @@
 ---
 tipo: materia
 sigaa: true
-atualizado: 2026-12-01
+atualizado: 2026-12-02
 tags: [faculdade, "inglês técnico"]
 ---
 
