@@ -57,3 +57,5 @@
 - 13/11/2026, 19:13:20 — `Apresentacao STEAM - PPTX.pptx` (~/Área de trabalho/Apresentacao STEAM - PPTX.pptx) → `anexos/slides/Apresentacao STEAM - PPTX.pptx`
 - 13/11/2026, 19:13:20 — `Apresentacao STEAM - PDF.pdf` (~/Área de trabalho/Apresentacao STEAM - PDF.pdf) → `anexos/apostilas-ebooks/Apresentacao STEAM - PDF.pdf`
 - 15/11/2026, 11:33:07 — `IMG_2026-11-15-10-52-56-634.jpg` (~/Downloads/IMG_2026-11-15-10-52-56-634.jpg) → `anexos/imagens/IMG_2026-11-15-10-52-56-634.jpg`
+- 03/12/2026, 10:23:59 — `Apostila TRE-RS Digitalizada.pdf` (~/Área de trabalho/Apostila TRE-RS Digitalizada.pdf) → `anexos/apostilas-ebooks/Apostila TRE-RS Digitalizada.pdf`
+- 03/12/2026, 10:23:59 — `Apostila TRE-RS - Texto OCR.txt` (~/Área de trabalho/Apostila TRE-RS - Texto OCR.txt) → `anexos/textos/Apostila TRE-RS - Texto OCR.txt`

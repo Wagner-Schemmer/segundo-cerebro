@@ -3,7 +3,7 @@
 > Tudo que o organizador moveu, do mais novo pro mais velho.
 > O arquivo original nunca é apagado — só muda de lugar.
 
-**44 arquivos organizados** · [log cru](sistema/memoria/arquivos-recebidos.md)
+**46 arquivos organizados** · [log cru](sistema/memoria/arquivos-recebidos.md)
 
 ---
 
@@ -89,6 +89,11 @@
 ## 🗓️ 15/11/2026
 
 - 🖼️ [IMG_2026-11-15-10-52-56-634.jpg](anexos/imagens/IMG_2026-11-15-10-52-56-634.jpg) — `anexos/imagens`
+
+## 🗓️ 03/12/2026
+
+- 📕 [Apostila TRE-RS Digitalizada.pdf](anexos/apostilas-ebooks/Apostila TRE-RS Digitalizada.pdf) — `anexos/apostilas-ebooks`
+- 📄 [Apostila TRE-RS - Texto OCR.txt](anexos/textos/Apostila TRE-RS - Texto OCR.txt) — `anexos/textos`
 
 ---
 
