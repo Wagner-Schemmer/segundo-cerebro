@@ -60,3 +60,4 @@
 - 03/12/2026, 10:23:59 — `Apostila TRE-RS Digitalizada.pdf` (~/Área de trabalho/Apostila TRE-RS Digitalizada.pdf) → `anexos/apostilas-ebooks/Apostila TRE-RS Digitalizada.pdf`
 - 03/12/2026, 10:23:59 — `Apostila TRE-RS - Texto OCR.txt` (~/Área de trabalho/Apostila TRE-RS - Texto OCR.txt) → `anexos/textos/Apostila TRE-RS - Texto OCR.txt`
 - 08/12/2026, 10:25:54 — `Apostila TRE-RS Digitada.docx` (~/Área de trabalho/Apostila TRE-RS Digitada.docx) → `anexos/textos/Apostila TRE-RS Digitada.docx`
+- 08/12/2026, 11:09:11 — `Apostila TRE-RS - Igual às fotos.docx` (~/Área de trabalho/Apostila TRE-RS - Igual às fotos.docx) → `anexos/textos/Apostila TRE-RS - Igual às fotos.docx`
