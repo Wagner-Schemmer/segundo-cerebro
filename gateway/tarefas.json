@@ -172,5 +172,13 @@
     "feita": false,
     "lembrado": true,
     "pg_id": "62fef01c-2e95-4367-89cd-d01272422060"
+  },
+  {
+    "id": 23,
+    "texto": "[BANCO DE DADOS I] Avalia o III - Comando SELECT (tarefa 02/12/2026)",
+    "prazo": 1796169600000,
+    "feita": false,
+    "lembrado": false,
+    "pg_id": "dfb1f059-649c-4f1b-a90b-2de451950d28"
   }
 ]
