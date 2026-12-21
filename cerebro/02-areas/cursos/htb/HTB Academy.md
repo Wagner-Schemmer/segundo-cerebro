@@ -2,7 +2,7 @@
  tipo: curso
  plataforma: HTB Academy
  progresso: null%
- atualizados: 2026-12-20
+ atualizados: 2026-12-21
 ---
 
 # 🎯 HTB Academy
